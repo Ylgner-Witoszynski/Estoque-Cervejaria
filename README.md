@@ -34,29 +34,24 @@ Durante o desenvolvimento do projeto, foram explorados os seguintes tópicos:
 
 - 📥 Download de um projeto base via **Git** para implementação dos testes
 - 🧠 Introdução conceitual sobre testes de software
-
   - Pirâmide de testes
   - Importância de cada tipo de teste no ciclo de desenvolvimento
 
 - 🔬 Foco em **testes unitários**
-
   - Por que são essenciais para qualidade e manutenção do código
 
 - 🧪 Principais frameworks de testes em Java
-
   - **JUnit 5**
   - **Mockito**
   - **Hamcrest**
 
 - ⚙️ Desenvolvimento de testes unitários para funcionalidades básicas:
-
   - Criação de cervejas
   - Listagem de cervejas
   - Consulta por nome
   - Exclusão de registros
 
 - 🔁 Aplicação de **TDD** em funcionalidades críticas:
-
   - Incremento de estoque
   - Decremento de estoque
 
@@ -110,7 +105,7 @@ http://localhost:8080/swagger-ui.html
 
 ## 🛠️ Tecnologias Utilizadas
 
-- ☕ **Java 14+**
+- ☕ **Java 25+**
 - 🌱 **Spring Boot**
 - 🗄️ **Spring Data JPA**
 - 🧪 **JUnit 5**
@@ -126,7 +121,7 @@ http://localhost:8080/swagger-ui.html
 
 Antes de executar o projeto, certifique-se de ter instalado:
 
-- Java 14 ou superior
+- Java 25 ou superior
 - Maven 3.6.3 ou superior
 - IntelliJ IDEA Community Edition (ou IDE de sua preferência)
 - Git instalado
@@ -162,4 +157,5 @@ Projeto desenvolvido durante a **Expert Class da Digital Innovation One**, minis
 ---
 
 🚀 _Projeto ideal para demonstrar conhecimentos em backend Java, testes unitários e boas práticas de desenvolvimento._
+
 # Estoque-Cervejaria
