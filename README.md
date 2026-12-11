@@ -73,6 +73,20 @@ Use o Maven Wrapper incluído no repositório.
 ./mvnw spring-boot:run
 ```
 
+Antes de iniciar, configure as credenciais locais usadas pela autenticação HTTP Basic. Não reutilize senhas pessoais nem exponha a aplicação na internet com esta configuração de demonstração.
+
+**Windows PowerShell**
+```powershell
+$env:BEERSTOCK_SECURITY_USERNAME = "local-user"
+$env:BEERSTOCK_SECURITY_PASSWORD = "defina-uma-senha-local-forte"
+```
+
+**macOS, Linux ou Git Bash**
+```bash
+export BEERSTOCK_SECURITY_USERNAME="local-user"
+export BEERSTOCK_SECURITY_PASSWORD="defina-uma-senha-local-forte"
+```
+
 A aplicação será iniciada em:
 
 ```
@@ -115,7 +129,7 @@ http://localhost:8080/swagger-ui.html
 
 ## 🔐 Credenciais da demonstração
 
-A configuração atual usa autenticação HTTP Basic com o usuário `user` e a senha `password`, definidos no código. Use essas credenciais somente em ambiente local; não publique esta configuração como serviço acessível pela internet.
+As credenciais HTTP Basic são lidas das variáveis `BEERSTOCK_SECURITY_USERNAME` e `BEERSTOCK_SECURITY_PASSWORD`. Elas são obrigatórias para iniciar a aplicação e não devem ser salvas no repositório.
 
 ---
 
