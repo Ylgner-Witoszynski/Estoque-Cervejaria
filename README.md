@@ -59,6 +59,22 @@ Durante o desenvolvimento do projeto, foram explorados os seguintes tópicos:
 
 ## 🚀 Executando o Projeto
 
+### 🔐 Configure as credenciais locais
+
+Antes de iniciar a aplicação ou executar os testes, defina credenciais locais para a autenticação HTTP Basic. Não reutilize senhas pessoais nem exponha a aplicação na internet com esta configuração de demonstração.
+
+**Windows PowerShell**
+```powershell
+$env:BEERSTOCK_SECURITY_USERNAME = "local-user"
+$env:BEERSTOCK_SECURITY_PASSWORD = "defina-uma-senha-local-forte"
+```
+
+**macOS, Linux ou Git Bash**
+```bash
+export BEERSTOCK_SECURITY_USERNAME="local-user"
+export BEERSTOCK_SECURITY_PASSWORD="defina-uma-senha-local-forte"
+```
+
 ### ▶️ Subir a aplicação
 
 Use o Maven Wrapper incluído no repositório.
@@ -73,20 +89,6 @@ Use o Maven Wrapper incluído no repositório.
 ./mvnw spring-boot:run
 ```
 
-Antes de iniciar, configure as credenciais locais usadas pela autenticação HTTP Basic. Não reutilize senhas pessoais nem exponha a aplicação na internet com esta configuração de demonstração.
-
-**Windows PowerShell**
-```powershell
-$env:BEERSTOCK_SECURITY_USERNAME = "local-user"
-$env:BEERSTOCK_SECURITY_PASSWORD = "defina-uma-senha-local-forte"
-```
-
-**macOS, Linux ou Git Bash**
-```bash
-export BEERSTOCK_SECURITY_USERNAME="local-user"
-export BEERSTOCK_SECURITY_PASSWORD="defina-uma-senha-local-forte"
-```
-
 A aplicação será iniciada em:
 
 ```
@@ -96,6 +98,8 @@ http://localhost:8080
 ---
 
 ### 🧪 Executar os testes unitários
+
+Use o mesmo terminal em que definiu as variáveis de ambiente acima.
 
 **Windows PowerShell**
 ```powershell
@@ -152,10 +156,9 @@ As credenciais HTTP Basic são lidas das variáveis `BEERSTOCK_SECURITY_USERNAME
 Antes de executar o projeto, certifique-se de ter instalado:
 
 - JDK 17
-- Maven 3.6.3 ou superior
+- Acesso à internet na primeira execução (o Maven Wrapper baixa a versão necessária)
 - IntelliJ IDEA Community Edition (ou IDE de sua preferência)
 - Git instalado
-- ☕ Vontade de aprender e evoluir constantemente
 
 ---
 
