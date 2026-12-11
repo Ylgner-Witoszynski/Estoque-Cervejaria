@@ -61,10 +61,16 @@ Durante o desenvolvimento do projeto, foram explorados os seguintes tópicos:
 
 ### ▶️ Subir a aplicação
 
-No terminal, execute o comando:
+Use o Maven Wrapper incluído no repositório.
 
+**Windows PowerShell**
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+**macOS, Linux ou Git Bash**
 ```bash
-mvn spring-boot:run
+./mvnw spring-boot:run
 ```
 
 A aplicação será iniciada em:
@@ -77,10 +83,14 @@ http://localhost:8080
 
 ### 🧪 Executar os testes unitários
 
-Para rodar toda a suíte de testes desenvolvida durante a live coding:
+**Windows PowerShell**
+```powershell
+.\mvnw.cmd clean test
+```
 
+**macOS, Linux ou Git Bash**
 ```bash
-mvn clean test
+./mvnw clean test
 ```
 
 ---
@@ -103,9 +113,15 @@ http://localhost:8080/swagger-ui.html
 
 ---
 
+## 🔐 Credenciais da demonstração
+
+A configuração atual usa autenticação HTTP Basic com o usuário `user` e a senha `password`, definidos no código. Use essas credenciais somente em ambiente local; não publique esta configuração como serviço acessível pela internet.
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
-- ☕ **Java 25+**
+- ☕ **Java 17**
 - 🌱 **Spring Boot**
 - 🗄️ **Spring Data JPA**
 - 🧪 **JUnit 5**
@@ -121,7 +137,7 @@ http://localhost:8080/swagger-ui.html
 
 Antes de executar o projeto, certifique-se de ter instalado:
 
-- Java 25 ou superior
+- JDK 17
 - Maven 3.6.3 ou superior
 - IntelliJ IDEA Community Edition (ou IDE de sua preferência)
 - Git instalado
