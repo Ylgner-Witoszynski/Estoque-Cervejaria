@@ -1,6 +1,7 @@
 package one.digitalinnovation.beerstock.config;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.http.HttpMethod;
 import org.springframework.security.config.annotation.authentication.builders.AuthenticationManagerBuilder;
@@ -13,6 +14,12 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig extends WebSecurityConfigurerAdapter {
+
+    @Value("${beerstock.security.username}")
+    private String username;
+
+    @Value("${beerstock.security.password}")
+    private String password;
 
     private static final String[] SWAGGER_WHITELIST = {
             "/v2/api-docs",
@@ -28,8 +35,8 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
     public void configureGlobal(AuthenticationManagerBuilder auth) throws Exception {
         PasswordEncoder encoder = PasswordEncoderFactories.createDelegatingPasswordEncoder();
         auth.inMemoryAuthentication()
-                .withUser("user")
-                .password(encoder.encode("password"))
+                .withUser(username)
+                .password(encoder.encode(password))
                 .roles("USER");
     }
 
